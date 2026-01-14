@@ -1,0 +1,41 @@
+{
+  "greeting": "Hei, {{name}}!",
+
+  "item_one": "{{count}} gjenstand",
+  "item_other": "{{count}} gjenstander",
+  "item_zero": "Ingen gjenstander",
+
+  "cart_one": "Du har {{count}} vare i handlekurven",
+  "cart_other": "Du har {{count}} varer i handlekurven",
+  "cart_zero": "Handlekurven din er tom",
+
+  "friend_male": "Han er vennen min",
+  "friend_female": "Hun er vennen min",
+  "friend": "De er vennen min",
+
+  "inner": "Dette er den indre teksten",
+  "outer": "Ytre inneholder: $t(inner)",
+
+  "welcome": "Velkommen til $t(appName)",
+  "appName": "i18next Demo",
+
+  "notification_male_one": "Han sendte deg {{count}} melding",
+  "notification_male_other": "Han sendte deg {{count}} meldinger",
+  "notification_female_one": "Hun sendte deg {{count}} melding",
+  "notification_female_other": "Hun sendte deg {{count}} meldinger",
+  "notification_one": "De sendte deg {{count}} melding",
+  "notification_other": "De sendte deg {{count}} meldinger",
+
+  "price": "Pris: {{val, currency(USD)}}",
+  "percent": "Rabatt: {{val, number(style: percent)}}",
+  "date": "Dato: {{val, datetime}}",
+  "number": "Antall: {{val, number}}",
+  "list": "Elementer: {{val, list}}",
+
+  "colors": ["rod", "gronn", "bla"],
+  "user": {
+    "name": "Ola",
+    "role": "administrator"
+  },
+  "steps": ["Forste steg", "Andre steg", "Tredje steg"]
+}

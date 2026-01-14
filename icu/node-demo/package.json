@@ -1,0 +1,14 @@
+{
+  "name": "icu-node-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Demo of ICU MessageFormat features with intl-messageformat",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "intl-messageformat": "^10.5.0"
+  }
+}

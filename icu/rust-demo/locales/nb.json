@@ -1,0 +1,19 @@
+{
+  "greeting": "Hei, {name}!",
+
+  "items": "{count, plural, =0{Ingen gjenstander} one{{count} gjenstand} other{{count} gjenstander}}",
+
+  "cart": "{count, plural, =0{Handlekurven din er tom} one{Du har {count} vare i handlekurven} other{Du har {count} varer i handlekurven}}",
+
+  "friend": "{gender, select, male{Han er vennen min} female{Hun er vennen min} other{De er vennen min}}",
+
+  "notification": "{gender, select, male{{count, plural, one{Han sendte deg {count} melding} other{Han sendte deg {count} meldinger}}} female{{count, plural, one{Hun sendte deg {count} melding} other{Hun sendte deg {count} meldinger}}} other{{count, plural, one{De sendte deg {count} melding} other{De sendte deg {count} meldinger}}}}",
+
+  "price": "Pris: {val, number, ::currency/USD}",
+
+  "percent": "Rabatt: {val, number, ::percent}",
+
+  "date": "Dato: {val, date, medium}",
+
+  "number": "Antall: {val, number}"
+}

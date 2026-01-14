@@ -1,0 +1,19 @@
+{
+  "greeting": "Hello, {name}!",
+
+  "items": "{count, plural, =0{No items} one{{count} item} other{{count} items}}",
+
+  "cart": "{count, plural, =0{Your cart is empty} one{You have {count} item in your cart} other{You have {count} items in your cart}}",
+
+  "friend": "{gender, select, male{He is my friend} female{She is my friend} other{They are my friend}}",
+
+  "notification": "{gender, select, male{{count, plural, one{He sent you {count} message} other{He sent you {count} messages}}} female{{count, plural, one{She sent you {count} message} other{She sent you {count} messages}}} other{{count, plural, one{They sent you {count} message} other{They sent you {count} messages}}}}",
+
+  "price": "Price: {val, number, ::currency/USD}",
+
+  "percent": "Discount: {val, number, ::percent}",
+
+  "date": "Date: {val, date, medium}",
+
+  "number": "Count: {val, number}"
+}

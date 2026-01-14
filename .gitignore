@@ -1,0 +1,46 @@
+# Node.js
+node_modules/
+package-lock.json
+.npm/
+
+# React/Vite
+dist/
+.vite/
+
+# Go
+go.sum
+
+# Java/Maven
+target/
+*.class
+*.jar
+.settings/
+.project
+.classpath
+
+# Kotlin/Gradle
+build/
+.gradle/
+*.class
+
+# Rust
+target/
+Cargo.lock
+**/*.rs.bk
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+.claude
